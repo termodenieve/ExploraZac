@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Evento</title>
+
+   
+</head>
+<body>
+    <h1>Crear nuevo evento</h1>
+    <form id="eventForm">
+        <label for="title">Título del Evento:</label>
+        <input type="text" id="title" name="title" required><br>
+
+        <label for="description">Descripción:</label>
+        <textarea id="description" name="description" required></textarea><br>
+
+        <label for="location">Ubicación:</label>
+        <input type="text" id="location" name="location" required><br>
+
+        <label for="startDate">Fecha de Inicio:</label>
+        <input type="date" id="startDate" name="startDate" required><br>
+
+        <label for="startTime">Hora de Inicio:</label>
+        <input type="time" id="startTime" name="startTime" required>
+
+        <label for="startAmPm"></label>
+        <select id="startAmPm" name="startAmPm" required>
+            <option value="AM">AM</option>
+            <option value="PM">PM</option>
+        </select><br>
+
+        <label for="endDate">Fecha de Fin:</label>
+        <input type="date" id="endDate" name="endDate" required><br>
+
+        <label for="endTime">Hora de Fin:</label>
+        <input type="time" id="endTime" name="endTime" required>
+        <label for="endAmPm"></label>
+        <select id="endAmPm" name="endAmPm" required>
+            <option value="AM">AM</option>
+            <option value="PM">PM</option>
+        </select><br>
+
+        <label for="category">Categoría:</label>
+        <select id="category" name="category" required>
+            <option value="Música">Música</option>
+            <option value="Arte y Cultura">Arte y cultura</option>
+            <option value="Teatro y Espectáculo">Teatro y espectáculo</option>
+            <option value="Deportes y actividades al aire libre">Deportes y actividades al aire libre</option>
+            <option value="Bazares">Bazares</option>
+            <option value="Ferias y Mercados">Ferias y Mercados</option>
+            <option value="Fiestas temáticas">Fiestas temáticas</option>
+            <option value="Familia y niños">Familia y niños</option>
+            <option value="Festividades y celebraciones">Festividades y celebraciones</option>
+            <option value="Moda y belleza">Moda y belleza</option>
+            <option value="Religión">Religión</option>
+            <option value="Gastronómico">Gastronómico</option>
+        </select><br><br>
+
+        <button type="submit">Crear Evento</button>
+    </form>
+
+</body>
+</html>
