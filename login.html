@@ -1,23 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>login</title>
+    <title>Iniciar sesión</title>
+    <link rel="stylesheet" href="css/login.css">
 </head>
 <body>
-    <h1>Iniciar sesion</h1>
-    <form action="" method="post">
-        <label for="usuario">Usuario:</label>
-        <input type="text" id="usuario" name="usuario"><br><br>
+    <div class="contenedor">
 
-        <label for="contraseña">Contraseña:</label>
-        <input type="text" id="contraseña" name="contraseña">
+        <div class="imagen"></div>
 
-    </form><br>
+   
+        <div class="formulario">
+            <h1>Iniciar sesión</h1>
+            <form action="" method="post">
+                <label for="usuario">Usuario:</label>
+                <input type="text" id="usuario" name="usuario">
 
-    <a href="registro.html">Crear Cuenta</a></p>
+                <label for="contraseña">Contraseña:</label>
+                <input type="password" id="contraseña" name="contraseña">
 
+                <button type="submit" class="btn-iniciar">Iniciar sesión</button>
+            </form>
+            <a href="registro.html" class="btn-crear-cuenta">Crear cuenta nueva</a>
+        </div>
+    </div>
 </body>
-
 </html>

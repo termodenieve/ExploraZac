@@ -3,24 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>crear cuenta</title>
+    <title>Crear cuenta</title>
+    <link rel="stylesheet" href="css/registro.css"> <!-- Ruta al archivo CSS -->
 </head>
 <body>
-    <h1>Crear cuenta</h1>
-    <form action="" method="post"></form> 
-    <label for="nombre_completo">Nombre completo:</label>
-    <input type="text" id="nombre_completo" name="nombre_completo" required><br><br>
+    <div class="contenedor">
+        <div class="imagen"></div>
+        <div class="formulario">
+            <h1>Crear cuenta</h1>
+            <form action="" method="post">
+                <label for="nombre_completo">Nombre completo:</label>
+                <input type="text" id="nombre_completo" name="nombre_completo" required>
 
-    <label for="username">Nombre de usuario:</label>
-    <input type="text" id="username" name="username"><br><br>
+                <label for="username">Nombre de usuario:</label>
+                <input type="text" id="username" name="username">
 
-    <label for="email">Correo electronico:</label>
-    <input type="text" id="email" name="email"><br><br>
+                <label for="email">Correo electrónico:</label>
+                <input type="text" id="email" name="email">
 
-    <label for="contraseña">Contraseña:</label>
-    <input type="text" id="contraseña" name="contraseña"><br><br>
+                <label for="contraseña">Contraseña:</label>
+                <input type="password" id="contraseña" name="contraseña">
 
-    <button type="submit">Crear usuario</button>
-</form> 
+                <button type="submit" class="btn-iniciar">Crear usuario</button>
+            </form> 
+            <a href="login.html" class="btn-crear-cuenta">¿Ya tienes una cuenta? Inicia sesión</a>
+        </div>
+    </div>
 </body>
 </html>
