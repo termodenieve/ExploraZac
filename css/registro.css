@@ -21,11 +21,11 @@ body {
 .imagen {
     width: 40%;
     background-image: url('../images/logo festy.png'); 
-    background-size: contain; /* Ajuste para mostrar la imagen completa */
+    background-size: contain; 
     background-repeat: no-repeat;
-    background-position: center; /* Centrado de la imagen */
-    padding: 20px; /* Añadido para dar espacio alrededor de la imagen */
-    box-sizing: border-box; /* Asegura que el padding no expanda el contenedor */
+    background-position: center; 
+    padding: 20px; 
+    box-sizing: border-box; 
 }
 
 .formulario {
