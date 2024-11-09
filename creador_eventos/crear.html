@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear un nuevo evento</title>
+    <link rel="stylesheet" href="/css/crear_evento.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Crear evento</h1>
+
+        <div class="image-upload">
+            <img src="/images/imagen.png" alt="Imagen de evento" class="image-preview">
+            <button>Cargar imagen</button>
+        </div>
+        
+        <input type="text" placeholder="Nombre del evento" class="input-field">
+        <textarea placeholder="Descripción" class="input-field"></textarea>
+        <input type="text" placeholder="Ubicación" class="input-field">
+
+        <label>Categorías</label>
+        <select>
+            <option>Música</option>
+            <option>Arte y cultura</option>
+            <option>Teatro y espectáculos</option>
+            <option>Deportes y actividades al aire libre</option>
+            <option>Bazares</option>
+            <option>Ferias y mercados</option>
+            <option>Fiestas temáticas</option>
+            <option>Familia y niños</option>
+            <option>Festividades y celebraciones</option>
+            <option>Moda y belleza</option>
+            <option>Religión</option>
+            <option>Gastronómico</option>
+        </select>
+
+        <div class="evento-fechas">
+            <div class="fecha-item">
+                <label>Fecha de inicio</label>
+                <input type="date" value="2024-11-09">
+            </div>
+            <div class="fecha-item">
+                <label>Hora de inicio</label>
+                <input type="time" value="13:00">
+            </div>
+        </div>
+
+        <div class="evento-fechas">
+            <div class="fecha-item">
+                <label>Fecha de fin</label>
+                <input type="date" value="2024-11-09">
+            </div>
+            <div class="fecha-item">
+                <label>Hora de fin</label>
+                <input type="time" value="16:00">
+            </div>
+        </div>
+
+        <button class="create-button">Crear</button>
+    </div>
+</body>
+</html>

@@ -11,7 +11,7 @@ body {
 }
 
 .header-content {
-    display: flex;
+     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 10px 20px;
@@ -20,7 +20,7 @@ body {
 }
 
 .logo {
-    width: 120px;
+    width: 100px;
 }
 
 .nav-links {
@@ -44,8 +44,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 40px 20px;
-    background-color: #f58220;
+    padding: 40px 10px;
+    background-color:#da7474;
     color: #fff;
     margin: 20px auto;
     max-width: 1200px;
@@ -87,7 +87,7 @@ body {
     font-size: 14px;
     width: 120px;
     text-decoration: none;
-    color: #333;
+    color: #010101;
     transition: transform 0.3s, color 0.3s;
 }
 
