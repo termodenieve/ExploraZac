@@ -1,0 +1,93 @@
+.guia-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.guia-card {
+  display: flex;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  align-items: flex-start;
+  transition: all 0.3s ease;
+}
+
+.guia-icono {
+  flex-shrink: 0;
+  margin-right: 20px;
+}
+
+.guia-icono img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  opacity: 0.8;
+}
+
+.guia-info h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  color: #333;
+}
+
+.guia-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.guia-info strong {
+  font-weight: bold;
+  color: #222;
+}
+
+/* 🔽 RESPONSIVE 🔽 */
+@media (max-width: 768px) {
+  .guia-card {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .guia-icono {
+    margin: 0 0 15px 0;
+  }
+
+  .guia-icono img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .guia-info h3 {
+    font-size: 15px;
+  }
+
+  .guia-info p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .guia-card {
+    padding: 15px;
+  }
+
+  .guia-icono img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .guia-info h3 {
+    font-size: 14px;
+  }
+
+  .guia-info p {
+    font-size: 12px;
+  }
+}

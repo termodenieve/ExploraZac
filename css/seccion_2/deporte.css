@@ -1,0 +1,157 @@
+p {
+  text-align: justify;
+}
+.deportes-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.deportes-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.deportes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.deporte-item {
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+.deporte-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.deporte-item p {
+  margin-top: 8px;
+  font-size: 1rem;
+}
+
+
+.principal-section {
+  padding: 20px 20px 40px;
+  background-color: #fff;
+}
+
+.principal-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.principal-content img {
+  flex: 1 1 300px;
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.principal-texto {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.principal-texto h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.principal-texto p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.section-deportes {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.section-deportes .text-content {
+  flex: 1;
+  min-width: 280px;
+}
+
+.section-deportes h2 {
+  font-family: 'Playfair Display', serif;
+  color: #7b3f00;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.section-deportes p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.section-deportes .image-deporte {
+  flex: 1;
+  min-width: 280px;
+  max-width: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-deportes img {
+  width: 100%;
+  height: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+@media screen and (max-width: 768px) {
+  .section-deportes {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .section-deportes .image-deporte {
+    max-width: 100%;
+  }
+
+  .section-deportes img {
+    max-height: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .marca-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .marca-texto h2 {
+    font-size: 2rem;
+  }
+
+  .deportes-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,201 @@
+p {
+  text-align: justify;
+}
+.intro-lugares {
+  max-width: 1000px;
+  margin: 160px auto 80px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.intro-lugares h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 800;
+}
+
+.intro-lugares p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* SECCIÓN INFORMATIVA */
+.info-section {
+  background-color: #fff;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.info-container {
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem; 
+  align-items: flex-start; 
+  justify-content: center;
+}
+
+.info-image img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.info-text {
+  max-width: 500px;
+  text-align: left;
+  padding-top: 1rem;
+}
+
+.info-text h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.info-text p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.info-button {
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+}
+
+.info-button:hover {
+  background-color: #333;
+}
+
+
+/* ESTILOS LAS IMAGES EN CIRCULO */
+.circle-showcase {
+  padding: 4rem 2rem;
+  background: #fff;
+  text-align: center;
+}
+.showcase-title {
+  font-size: 1.8rem;
+  margin-bottom: 3rem;
+}
+.circle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+.cirle-card {
+  text-align: center;
+}
+.circle-card img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.circle-name {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+.circle-price {
+  color: #333;
+  font-size: 0.95rem;
+}
+.showcase-btn-container {
+  margin-top: 2.5rem;
+}
+.showcase-btn {
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+.showcase-btn:hover {
+  background: #333;
+}
+
+/* SECCIÓN DE LAS IMAGES EN CIRCULO */
+ .section-romance {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+
+
+.section-romance .text-content {
+  flex: 1;
+  min-width: 280px;
+}
+
+.section-romance h2 {
+  font-family: 'Playfair Display', serif;
+  color: #a86f1e;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.section-romance p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.section-romance .image-wrapper {
+  flex: 1;
+  min-width: 280px;
+  max-width: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-romance img {
+  width: 100%;
+  height: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive layout */
+@media screen and (max-width: 768px) {
+  .section-romance{
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .section-romance .image-wrapper {
+    max-width: 100%;
+  }
+
+  .section-romance img {
+    max-height: 250px;
+  }
+}

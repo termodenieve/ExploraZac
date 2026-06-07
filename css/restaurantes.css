@@ -1,0 +1,263 @@
+.intro-lugares {
+  max-width: 1000px;
+  margin: 160px auto 80px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.intro-lugares h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 800;
+}
+
+.intro-lugares p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+
+.categorias-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 2rem;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.categoria-btn {
+  padding: 0.7rem 1.5rem;
+  border: 2px solid #000;
+  background: transparent;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+.categoria-btn.active {
+  background: #000;
+  color: white;
+}
+
+/* COLOR PRINCIPAL */
+:root {
+  --color-principal: #913e37;
+  --color-hover: #000;
+  --color-texto: #fff;
+}
+
+/* Botones de categorías */
+.categoria-btn {
+  background-color: var(--color-principal);
+  color: var(--color-texto);
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.categoria-btn:hover {
+  background-color: var(--color-hover);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+h2, h3, h4 {
+  color: var(--color-principal);
+}
+
+.info-box i,
+.social-links a i {
+  color: var(--color-principal);
+  transition: color 0.3s ease;
+}
+
+.info-box i:hover,
+.social-links a i:hover {
+  color: var(--color-hover);
+}
+
+.restaurante {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+.info-restaurante {
+  flex: 1 1 100%;
+  max-width: 100%;
+  margin-bottom: 2rem;
+}
+
+.info-restaurante h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-principal);
+}
+
+.info-restaurante p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.info-restaurante ul {
+  list-style: disc;
+  padding-left: 1.2rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.info-restaurante ul li {
+  margin-bottom: 0.5rem;
+}
+
+.blog-cards {
+  flex: 1 1 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.card .fecha {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0.5rem 0;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-principal);
+}
+
+.card a {
+  text-decoration: none;
+  color: #000;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.card a:hover {
+  text-decoration: underline;
+  color: var(--color-principal);
+}
+
+.card.mapa .map-container {
+  position: relative;
+  padding-bottom: 56.25%; 
+  height: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.card.mapa iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 6px;
+}
+
+
+.circle-showcase {
+  padding: 4rem 2rem;
+  background: #fff;
+  text-align: center;
+}
+
+.showcase-title {
+  font-size: 1.8rem;
+  margin-bottom: 3rem;
+  color: var(--color-principal);
+}
+
+.circle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.circle-card {
+  text-align: center;
+}
+
+.circle-card img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.circle-card img:hover {
+  transform: scale(1.05);
+}
+
+.circle-name {
+  font-weight: 600;
+  margin-top: 1rem;
+  color: var(--color-principal);
+}
+
+.circle-price {
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.showcase-btn-container {
+  margin-top: 2.5rem;
+}
+
+.showcase-btn {
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.showcase-btn:hover {
+  background: #333;
+}
+

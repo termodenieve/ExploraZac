@@ -1,61 +1,10 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.hero-section {
+  position: relative;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f9;
-    
-}
-
-.header-content {
-     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 10px 20px;
-    background-color: #fff;
-    border-bottom: 1px solid #ddd;
-}
-
-.logo {
-    width: 100px;
-}
-
-.nav-links {
-    list-style-type: none;
-    display: flex;
-    gap: 20px;
-}
-
-.nav-links a {
-    text-decoration: none;
-    color: #333;
-    font-size: 16px;
-    transition: color 0.3s;
-}
-
-.nav-links a:hover {
-    color: #f58220;
-}
-
-
-.hero-image {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    filter: brightness(60%);
-   
-}
-
-.hero-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    margin: 10px;
+.carousel-item img {
+  height: 85vh;
+  object-fit: cover;
 }
 
 .hero-text {
@@ -64,86 +13,315 @@ body {
     left: 50%;
     transform: translate(-50%, -50%);
     text-align: center;
-    z-index: 2;
+    color: #fff;
+    z-index: 10;
 }
 
 .hero-text h2 {
     font-size: 3rem;
-    font-weight: bold;
-    margin-bottom: 1rem;
-    color: #fff;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.6);
 }
 
 .hero-text p {
-    font-size: 1.5rem;
-    margin-bottom: 2rem;
-    color: #f7d488;
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+    color: #ffe29a;
 }
 
 .cta-button {
-    background-color: #a63e46;
-    color: #fff;
-    padding: 0.8rem 1.5rem;
-    font-size: 1rem;
+    background-color: #d12d45;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 30px;
+    font-weight: 500;
     text-decoration: none;
-    border-radius: 5px;
+    transition: background-color 0.3s ease;
 }
 
 .cta-button:hover {
-    background-color: #e57373;
+    background-color: #a22334;
+}
+
+ .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #d35400;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .content {
+            font-size: 16px;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+        
+        .content p {
+            margin-bottom: 15px;
+        }
+        
+        .highlight {
+            font-weight: bold;
+            color: #2980b9;
+        }
+
+.icon-section a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.icon-item {
+  text-align: center;
+  cursor: pointer;
 }
 
 
-/* estilos de las categorias */
-
-h2 {
-    font-size: 28px;
-    color: #333;
-    margin-bottom: 20px;
+.zacatecas-footer {
+  background-color: #7a0c2e;
+  color: white;
+  padding: 50px 30px 20px;
+     font-family: 'Montserrat', sans-serif;
 }
 
-.seccion-categoria {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    max-width: 1200px;
-    margin: auto;
-    padding: 20px;
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.categoria {
-    flex: 1 1 calc(50% - 20px); 
-    background-color: #fff;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    padding: 20px;
+.footer-left {
+  flex: 1 1 250px;
+}
+
+.footer-left .logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.footer-left .contacto p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.footer-column {
+  flex: 1 1 180px;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 5px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin-top: 40px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.gobierno-logo {
+  width: 150px;
+}
+
+.social-icons i {
+  font-size: 18px;
+  margin: 0 8px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.social-icons i:hover {
+  color: #ffcccb;
+}
+
+.meetings-logo img {
+  width: 100px;
+}
+.zacatecas-footer {
+  background-image: url('https://static.caribbeannewsdigital.com/cdn/ff/NvnTTCnxhY6iEdfFp3jA9rjwQSphDlVyAcKpFLPpi8U/1707784608/public/sites/default/files/es/imagenes_noticias/201038-zacatecas.jpg'); /* Asegúrate de usar la ruta correcta */
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat; 
+  color: white;        
+  padding: 40px 20px;
+}
+
+.video-wrapper {
+  max-width: 1000px; 
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.video-section h2 {
+  color: #d12d45;
+  font-weight: bold;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+
+.icon-section {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 30px 0;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.icon-item {
+  width: 100px;
+  color: #333;
+}
+
+.icon-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  transition: transform 0.3s;
+}
+
+.icon-item p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.icon-item:hover img {
+  transform: scale(1.1);
+}
+
+
+
+.zac-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 20px;
+  gap: 60px;
+}
+
+.zac-text {
+  flex: 1;
+  max-width: 350px;
+}
+
+.zac-text h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #c1873c; 
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.zac-text p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  border-bottom: 2px dotted #ccc;
+  padding-bottom: 10px;
+}
+
+
+.zac-video {
+  flex: 2;
+  max-width: 800px;
+  width: 100%;
+}
+
+
+.embed-responsive {
+  position: relative;
+  display: block;
+  width: 100%;
+
+  overflow: hidden;
+}
+
+.embed-responsive .embed-responsive-item,
+.embed-responsive iframe,
+.embed-responsive embed,
+.embed-responsive object,
+.embed-responsive video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  height: 100%;
+  width: 100%;
+  border: 0;
+}
+
+
+
+@media (max-width: 992px) {
+
+  .carousel-item img {
+    height: 65vh;
+  }
+  .hero-text h2 { font-size: 2.2rem; }
+  .hero-text p { font-size: 1rem; }
+
+
+  .zac-layout {
+    flex-direction: column;
     text-align: center;
-}
-
-.categoria img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 5px;
-    margin-bottom: 15px;
-}
-
-.categoria h3 {
-    font-size: 20px;
-    color: #333;
-    margin-bottom: 10px;
-}
-
-.categoria p {
-    font-size: 14px;
-    color: #666;
+    gap: 30px;
+  }
+  .zac-text { max-width: 100%; }
+  .zac-video { max-width: 100%; }
 }
 
 
-.carousel-item img {
-    height:595px; 
-    object-fit: cover;
-    width: 100%;
+@media (max-width: 576px) {
+
+  .carousel-item img {
+    height: 55vh;
+  }
+  .hero-text {
+    top: 50%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+  }
+  .hero-text h2 { font-size: 1.6rem; line-height: 1.2; }
+  .hero-text p { font-size: 0.9rem; }
+
+
+  .embed-responsive {
+    aspect-ratio: 16 / 9; 
+  }
 }
 
 
+@media (max-width: 400px) {
+  .hero-text h2 { font-size: 1.4rem; }
+  .hero-text p { font-size: 0.85rem; }
+}

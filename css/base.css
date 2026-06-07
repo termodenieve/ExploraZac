@@ -1,0 +1,480 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 12px;
+  background: #ff3b30;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,.18);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(12px) scale(.94);
+  pointer-events: none;
+  transition: opacity .25s ease, transform .25s ease, box-shadow .25s ease;
+  z-index: 9999;
+}
+
+.to-top.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.to-top:hover {
+  box-shadow: 0 10px 24px rgba(0,0,0,.22);
+}
+
+.to-top:focus-visible {
+  outline: 3px solid #ffd9d7;
+  outline-offset: 2px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f8f9fa;
+}
+
+p {
+  text-align: justify;
+}
+.header-content {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: rgba(80, 80, 80, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  transition: background-color 0.3s ease;
+}
+
+.logo {
+  width: 250px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a,
+.dropdown-title {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 10px 15px;
+  display: inline-block;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 4px;
+}
+
+.nav-links a:hover,
+.dropdown-title:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffcc00;
+}
+
+.dropdown-menu {
+  display: block;
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgba(80, 80, 80, 0.8); 
+  padding: 10px 0;
+  min-width: 180px;
+  border-radius: 4px;
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s linear 0.3s;
+  transform: translateY(10px);
+  z-index: 9999;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0s;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 4px;
+}
+
+.dropdown-menu li a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffcc00;
+}
+
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+
+.hero {
+  position: relative;
+  height: 600px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+
+.hero-social-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(199, 90, 53, 0.9); 
+  padding: 18px 20px;
+  display: flex;
+  justify-content: center;
+  z-index: 3;
+}
+
+.hero-social-bar .social-links {
+  display: flex;
+  gap: 30px;
+}
+
+.hero-social-bar a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.hero-social-bar a i {
+  font-size: 1.2rem;
+  color: #ffcc00;
+}
+
+.hero-social-bar a:hover {
+  color: #ffcc00;
+}
+
+
+
+.final-invitacion {
+
+  color: rgb(19, 19, 19);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.final-invitacion .final-contenido {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.final-invitacion h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.final-invitacion p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.intro-lugares {
+  max-width: 1000px;
+  margin: 160px auto 80px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.intro-lugares h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 800;
+}
+
+.intro-lugares p {
+  font-size: 1rem;
+  text-align: justify;
+  line-height: 1.8;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+.main-content {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.zacatecas-footer {
+  background-image: url('https://static.caribbeannewsdigital.com/cdn/ff/NvnTTCnxhY6iEdfFp3jA9rjwQSphDlVyAcKpFLPpi8U/1707784608/public/sites/default/files/es/imagenes_noticias/201038-zacatecas.jpg');
+  background-color: #7a0c2e;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 40px 20px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-left {
+  flex: 1 1 250px;
+}
+
+.footer-left .logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.footer-left .contacto p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.footer-column {
+  flex: 1 1 180px;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 5px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin-top: 40px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.gobierno-logo {
+  width: 150px;
+}
+
+.social-icons i {
+  font-size: 18px;
+  margin: 0 8px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.social-icons i:hover {
+  color: #ffcccb;
+}
+
+.meetings-logo img {
+  width: 100px;
+}
+
+
+@media (max-width: 1024px) {
+  .main-content {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .hero {
+    height: 450px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 2rem;
+  }
+
+  .hero-overlay p {
+    font-size: 1rem;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    right: 0;
+    width: 250px;
+    height: calc(100vh - 70px);
+    background: rgba(80, 80, 80, 0.95);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    gap: 15px;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 1000;
+  }
+
+  .nav-links.show {
+    transform: translateX(0);
+  }
+
+  .nav-links .dropdown-menu {
+    position: static;
+    background: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    padding-left: 10px;
+  }
+
+  .nav-links .dropdown-title {
+    cursor: pointer;
+  }
+
+  .dropdown-menu {
+    display: none;
+    flex-direction: column;
+  }
+
+  .dropdown.open .dropdown-menu {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 350px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 1.7rem;
+    line-height: 1.2;
+  }
+
+  .hero-overlay p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 280px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-overlay p {
+    font-size: 0.9rem;
+  }
+
+  .main-content {
+    padding: 20px 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .to-top {
+    width: 40px;
+    height: 40px;
+    right: 15px;
+    bottom: 15px;
+    border-radius: 10px;
+  }
+  .to-top svg {
+    width: 18px;
+    height: 18px;
+  }
+}

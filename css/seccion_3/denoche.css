@@ -1,0 +1,166 @@
+.about-text {
+  flex: 1;
+  min-width: 300px;
+  padding-right: 30px;
+}
+
+.about-text h2 {
+  color: #c75a35;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.about-text p {
+  flex: 2;
+  line-height: 1.6;
+  margin-bottom: 18px;
+  color: #222;
+  text-align: justify;
+}
+
+
+.about-gallery {
+  flex: 1;
+  min-width: 300px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  align-content: flex-start;
+}
+
+.about-gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.tab-button:hover,
+.tab-button.active {
+  background-color: #7c5449;
+}
+
+.tab-content {
+  display: none;
+  padding: 40px 5%;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+
+.about-content {
+  width: 100%;
+}
+
+.about-text {
+  width: 100%;
+}
+
+.info-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.info-main {
+  flex: 2;
+  min-width: 300px;
+}
+
+.info-box {
+  flex: 1;
+  min-width: 280px;
+  background-color: #c75a35;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Enlace de la ubicación dentro del info-box */
+.info-box a {
+  color: #eceae4;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, text-decoration 0.3s;
+}
+
+.info-box a:hover {
+  color: #ffffff; /* cambia a blanco al pasar el mouse */
+  text-decoration: underline;
+}
+
+
+.info-box h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #ffcc00;
+}
+
+.info-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-box li {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.info-box strong {
+  color: #ffffff;
+}
+
+.info-box i {
+  margin-right: 8px;
+  color: #ffcc00;
+  width: 20px;
+  text-align: center;
+}
+
+.social-section {
+  margin-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 15px;
+}
+
+.social-section h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+.social-links {
+  list-style: none;
+  padding: 0;
+}
+
+.social-links li {
+  margin-bottom: 10px;
+}
+
+.social-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  transition: color 0.3s;
+}
+
+.social-links a i {
+  font-size: 1.2rem;
+  margin-right: 10px;
+  color: #ffcc00;
+  width: 20px;
+}
+
+.social-links a:hover {
+  color: #ffcc00;
+}

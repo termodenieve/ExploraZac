@@ -1,0 +1,56 @@
+
+/* Grid */
+.destinos-grid {
+  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.destino-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.destino-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.destino-card a {
+  display: block;
+  transition: transform 0.3s;
+}
+
+.destino-card a:hover {
+  transform: scale(1.02);
+}
+
+.destino-card p {
+  margin: 10px 15px;
+  font-size: 0.9rem;
+  color: #444;
+  text-align: center;
+}
+
+
+.destino-card h3 {
+  margin: 15px 0 10px;
+}
+
+
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+
